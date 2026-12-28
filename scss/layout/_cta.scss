@@ -1,0 +1,66 @@
+
+@use "../abstract/variables" as *;
+
+.cta {
+  padding: $spacing-3xl 0;
+  background: $primary-dark;
+  color: $white;
+  text-align: center;
+
+  &__content {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+
+  &__title {
+    color: $white;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: $spacing-md;
+  }
+
+  &__text {
+    color: rgba($white, 0.85);
+    margin-bottom: $spacing-lg;
+  }
+
+  &__buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: $spacing-md;
+  }
+}
+
+@media (max-width: 767px) {
+  .cta {
+    padding: $spacing-2xl 0;
+  }
+}
+
+// CTA de la página Soluciones (fondo oscuro para que el botón secundario se vea)
+.solutions-cta {
+  padding: $spacing-3xl $spacing-md;
+  background: $primary-dark;
+  color: $white;
+  text-align: center;
+
+  h2 {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: 700;
+    color: $white;
+    margin-bottom: $spacing-md;
+  }
+
+  p {
+    max-width: 560px;
+    margin: 0 auto $spacing-2xl;
+    color: rgba($white, 0.75);
+  }
+}
+
+// Separación entre botones (Soluciones y Nosotros)
+.solutions-cta .nova-btn,
+.about-cta .nova-btn {
+  margin: $spacing-xs $spacing-sm;
+}

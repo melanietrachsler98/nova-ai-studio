@@ -1,0 +1,28 @@
+@use "../abstract/variables" as *;
+
+body {
+  font-family: $text-font;
+  color: $text-color;
+  background-color: $background;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: $title-font;
+  line-height: 1.2;
+  color: $text-color;
+}
+
+p {
+  margin-bottom: $spacing-md;
+}
+
+.hero__content p {
+  margin-bottom: 0;
+}
